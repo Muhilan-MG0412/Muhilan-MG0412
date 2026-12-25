@@ -2,7 +2,7 @@
 
 ![Muhilan M.G. — Embedded Systems, IoT, AI and Full-Stack Development](https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,50:0284c7,100:22d3ee&height=190&section=header&text=MUHILAN%20M.G.&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=44)
 
-![Electronics and Communication Engineering | Tamil Nadu, India](https://capsule-render.vercel.app/api?type=rect&color=0b1220&height=38&section=header&text=ELECTRONICS%20AND%20COMMUNICATION%20ENGINEERING%20%20%7C%20%20TAMIL%20NADU%2C%20INDIA&fontSize=13&fontColor=7dd3fc)
+**Electronics and Communication Engineering · Tamil Nadu, India**
 
 </div>
 
